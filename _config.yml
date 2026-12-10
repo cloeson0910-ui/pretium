@@ -1,0 +1,3 @@
+include:
+  - _expo
+  - node_modules

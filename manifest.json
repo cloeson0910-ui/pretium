@@ -1,0 +1,14 @@
+{
+  "name": "Pretium",
+  "short_name": "Pretium",
+  "description": "Preventivi, clienti e cantieri sul computer",
+  "start_url": "/pretium/",
+  "scope": "/pretium/",
+  "display": "standalone",
+  "background_color": "#0b0b0d",
+  "theme_color": "#0b0b0d",
+  "icons": [
+    { "src": "/pretium/icona-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/pretium/icona-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
