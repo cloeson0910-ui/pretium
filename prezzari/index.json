@@ -1,0 +1,159 @@
+{
+ "aggiornato": "2026-12-11",
+ "mestieri": [
+  "imbianchino",
+  "muratore",
+  "piastrellista",
+  "cartongessista",
+  "falegname",
+  "fabbro",
+  "idraulico",
+  "elettricista",
+  "climatizzazione",
+  "giardiniere",
+  "pulizie"
+ ],
+ "regioni": {
+  "basilicata": {
+   "anno": 2026,
+   "ver": 1,
+   "file": "basilicata-2026.json",
+   "fonte": "Prezzario Regione Basilicata 2026",
+   "mestieri": {
+    "imbianchino": 958,
+    "muratore": 1266,
+    "piastrellista": 722,
+    "cartongessista": 247,
+    "falegname": 592,
+    "fabbro": 410,
+    "idraulico": 2611,
+    "elettricista": 2581,
+    "climatizzazione": 3087,
+    "giardiniere": 173
+   }
+  },
+  "emilia-romagna": {
+   "anno": 2026,
+   "ver": 1,
+   "file": "emilia-romagna-2026.json",
+   "fonte": "Prezzario Regione Emilia-Romagna 2026",
+   "mestieri": {
+    "imbianchino": 1338,
+    "muratore": 2279,
+    "piastrellista": 712,
+    "cartongessista": 739,
+    "falegname": 1552,
+    "fabbro": 1161,
+    "idraulico": 8807,
+    "elettricista": 8008,
+    "climatizzazione": 1486,
+    "giardiniere": 204
+   }
+  },
+  "marche": {
+   "anno": 2026,
+   "ver": 1,
+   "file": "marche-2026.json",
+   "fonte": "Prezzario Regione Marche 2026",
+   "mestieri": {
+    "imbianchino": 1424,
+    "muratore": 3220,
+    "piastrellista": 1111,
+    "cartongessista": 1547,
+    "falegname": 554,
+    "fabbro": 447,
+    "idraulico": 2830,
+    "elettricista": 3478,
+    "climatizzazione": 5518,
+    "giardiniere": 21
+   }
+  },
+  "puglia": {
+   "anno": 2026,
+   "ver": 1,
+   "file": "puglia-2026.json",
+   "fonte": "Prezzario Regione Puglia 2026 (DGR 774 del 16/06/2026)",
+   "mestieri": {
+    "imbianchino": 679,
+    "muratore": 2603,
+    "piastrellista": 811,
+    "cartongessista": 191,
+    "falegname": 578,
+    "fabbro": 217,
+    "idraulico": 929,
+    "elettricista": 3418,
+    "climatizzazione": 2051,
+    "giardiniere": 325,
+    "pulizie": 25
+   }
+  },
+  "sardegna": {
+   "anno": 2026,
+   "ver": 1,
+   "file": "sardegna-2026.json",
+   "fonte": "Prezzario Regione Sardegna 2026",
+   "mestieri": {
+    "imbianchino": 1116,
+    "muratore": 1175,
+    "piastrellista": 954,
+    "cartongessista": 577,
+    "falegname": 255,
+    "fabbro": 86,
+    "idraulico": 1364,
+    "elettricista": 3748,
+    "climatizzazione": 249
+   }
+  },
+  "toscana": {
+   "anno": 2026,
+   "ver": 1,
+   "file": "toscana-2026.json",
+   "fonte": "Prezzario Regione Toscana 2026 (provincia di Firenze)",
+   "mestieri": {
+    "imbianchino": 1712,
+    "muratore": 2198,
+    "piastrellista": 1207,
+    "cartongessista": 329,
+    "falegname": 2037,
+    "fabbro": 582,
+    "idraulico": 3988,
+    "elettricista": 3064,
+    "climatizzazione": 1107,
+    "giardiniere": 472
+   }
+  },
+  "lombardia": {
+   "anno": 2026,
+   "ver": 1,
+   "file": "lombardia-2026.json",
+   "fonte": "Prezzario Regione Lombardia 2026",
+   "mestieri": {
+    "imbianchino": 244,
+    "piastrellista": 417,
+    "cartongessista": 128,
+    "falegname": 7,
+    "fabbro": 27,
+    "idraulico": 660,
+    "elettricista": 1962,
+    "climatizzazione": 731
+   }
+  },
+  "sicilia": {
+   "anno": 2024,
+   "ver": 1,
+   "file": "sicilia-2024.json",
+   "fonte": "Prezzario Regione Siciliana 2024 (prorogato per il 2026)",
+   "mestieri": {
+    "imbianchino": 301,
+    "muratore": 1126,
+    "piastrellista": 304,
+    "cartongessista": 388,
+    "falegname": 191,
+    "fabbro": 35,
+    "idraulico": 2562,
+    "elettricista": 1998,
+    "climatizzazione": 327
+   }
+  }
+ }
+}
